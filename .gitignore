@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Playwright reports
+playwright-report/
+test-results/
+
+# Environment variables
+.env
+
+# Editor and operating system
+.DS_Store
+.vscode/
