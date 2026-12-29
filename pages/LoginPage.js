@@ -10,8 +10,10 @@ export class LoginPage {
   }
 
   async goto() {
-    await this.page.goto('/');
-  }
+  await this.page.goto('index.htm', {
+    waitUntil: 'domcontentloaded'
+  });
+}
 
   async login(username, password) {
     await this.usernameInput.fill(username);
